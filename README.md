@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Jarrell 👋
 
-<!--
-**jarrellsmith-dev/jarrellsmith-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m currently learning data analytics and building my skills in:
 
-Here are some ideas to get you started:
+- Python 🐍
+- SQL 🗄️
+- Data analysis 📊
+- Machine learning 🤖 (beginner)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goals
+- Become a data scientist / machine learning engineer
+- Build real-world data and ML projects
+- Grow a strong technical portfolio
+
+## Currently working on
+- Python fundamentals
+- GitHub projects
+- Intro machine learning tutorials
+
+
